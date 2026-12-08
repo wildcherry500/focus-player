@@ -1,5 +1,7 @@
 # Focus Player
 
+![Focus Player paused during a rocket-building lesson, with playback controls and a notes area below the video.](https://github.com/user-attachments/assets/d3e30a7f-5d96-49bd-b43f-e999ef312f9c)
+
 A distraction-free YouTube learning player for homeschool families and diverse learners.
 
 ## Live App
